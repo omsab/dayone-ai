@@ -1,0 +1,34 @@
+.cities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:510px;margin-top:30px}
+.cities button{position:relative;isolation:isolate;overflow:hidden;border:1px solid #ffffff40;border-radius:14px;background:#0a1e2d;color:white;display:flex;justify-content:center;align-items:end;padding:0 2px 6px;font-size:14px;font-weight:700;line-height:1.55;min-height:84px;text-shadow:0 1px 5px #000}
+.cities button:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#021223 0%,#041623ad 23%,transparent 51%),var(--scene) 87% 68%/135% 146%;transition:transform .35s}
+.cities button:hover:before{transform:scale(1.09)}
+.cities button[aria-pressed=true]{border-color:#6cebd6;box-shadow:0 0 0 2px #6cebd6;color:#9ffdeb}
+.cities button[aria-pressed=true]:after{content:"✓";position:absolute;top:5px;right:5px;font:700 12px/18px Arial;border-radius:100%;background:#79f9d9;color:#0b3141;width:18px;text-shadow:none}
+.project .cities{margin:22px 0 30px}.project .cities button[aria-pressed=true]{box-shadow:0 0 0 2px #0e726c}.project .cities button{min-height:73px}
+@media(min-width:861px){.hero .copy{padding:42px 0}.hero .land{width:min(66%,900px)}.hero .land .device{width:34%;max-width:39cqh}}
+@media(max-width:1100px){.cities{gap:7px}.cities button{font-size:13px;min-height:70px}}
+@media(max-width:880px){.project .cities{margin-inline:auto}}
+@media(max-width:860px){.hero .cities{margin:26px auto 0}.hero .land{margin-top:4px}}
+@media(max-width:420px){.cities button,.project .cities button{font-size:12px;min-height:65px;border-radius:10px}.cities button[aria-pressed=true]:after{width:14px;line-height:14px;font-size:10px;top:3px;right:3px}}
+@media(prefers-reduced-motion:reduce){.cities button:before{transition:none}}
+.tourbar{display:flex;align-items:center;gap:12px;max-width:510px;margin-top:10px;--accent:var(--mint);--line:#ffffff26}
+.tourname{font-weight:700;font-size:15px;min-width:64px;text-align:start}
+.tourcount{color:inherit;opacity:.72;font:600 12px Man;white-space:nowrap}
+.track{height:3px;flex:1;background:var(--line);border-radius:8px;overflow:hidden}
+.track i{display:block;width:100%;height:100%;background:var(--accent);transform-origin:left}
+html[dir=rtl] .track i{transform-origin:right}
+.tourtools{display:flex;align-items:center;gap:2px}
+.tourtools button{display:grid;place-items:center;min-width:40px;height:40px;border-radius:50%;font:21px Arial}
+.tourtools .playCity{border:1px solid var(--line);color:var(--accent)}
+.tourtools svg{width:18px;height:18px;fill:currentColor}
+.tourtools button:hover{background:var(--line);color:var(--accent)}
+html[dir=rtl] .tourtools button:not(.playCity){transform:scaleX(-1)}
+.project .cities{margin-bottom:0}
+.project .tourbar{--accent:#0f6666;--line:#14445330;margin-bottom:20px}
+.phones,.display .device{position:relative}
+.outgoing{pointer-events:none!important;transition:none!important}
+img.outgoing{z-index:2}
+.land,.phones,.cities{touch-action:pan-y pinch-zoom}
+@media(max-width:880px){.tourbar{margin-inline:auto}}
+@media(max-width:480px){.tourbar{gap:7px}.tourname{font-size:14px;min-width:54px}.tourtools button{min-width:38px;height:38px}}
+@media(max-width:860px){.hero .copy{display:contents}.hero .stage{display:flex;flex-direction:column;text-align:center}.hero .app{margin-top:32px}.hero .land{order:1}.hero .cities,.hero .tourbar{order:2;width:100%;margin-top:10px}.hero .tourbar{margin-bottom:22px}.hero .actions{margin-top:20px}}
