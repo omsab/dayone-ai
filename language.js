@@ -1,5 +1,15 @@
 (()=>{
  const select=document.querySelector('#lang'),label=select.closest('label');
+ const storageKey='dayone-ai.language';
+ const supported=value=>Array.from(select.options).some(option=>option.value===value);
+ const requested=new URLSearchParams(location.search).get('lang');
+ let saved=null;
+ try { saved=localStorage.getItem(storageKey) } catch { /* Storage may be disabled. */ }
+ // A shared link overrides the preference for this visit only.
+ select.value=supported(requested)?requested:supported(saved)?saved:'en';
+ function remember(value){
+   try { localStorage.setItem(storageKey,value) } catch { /* Keep switching available. */ }
+ }
  const picker=document.createElement('div');
  picker.className='language';
  const globe=label.querySelector('svg');
@@ -14,6 +24,7 @@
    button.firstElementChild.lang=option.value;button.firstElementChild.textContent=option.text;
    button.onclick=()=>{
      close(true);
+     remember(option.value);
      if(select.value!==option.value){select.value=option.value;select.dispatchEvent(new Event('change',{bubbles:true}))}
    };
    list.append(button);return button;

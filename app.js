@@ -51,6 +51,4 @@ dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 $('#open').onclick=$('#expand').onclick=()=>show(active);
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
 $('nav').onclick=()=>{$('nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')};
-const initial=new URLSearchParams(location.search).get('lang');
-if(Object.hasOwn(content,initial))lang.value=initial;
 lang.onchange=()=>{render();history.replaceState(null,'',query()+location.hash)};render();
