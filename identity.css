@@ -1,0 +1,4 @@
+.brand img{display:block;width:clamp(148px,13vw,183px);height:auto}
+.brand:hover img{filter:brightness(1.12)}
+@media(max-width:880px){.brand img{width:clamp(124px,36vw,155px)}}
+@media(min-width:881px) and (max-width:1080px){.brand img{width:138px}}

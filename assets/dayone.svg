@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 100" role="img" aria-label="DayOne AI"><defs>
+ <linearGradient id="arc" x2=".8" y2="1">
+ <stop stop-color="#b2fff1"/><stop offset=".35" stop-color="#51efdb"/><stop offset=".77" stop-color="#38bafa"/><stop offset="1" stop-color="#797bff"/>
+ </linearGradient>
+ <linearGradient id="one" x2=".25" y2="1"><stop stop-color="#efffff"/><stop offset="1" stop-color="#47efcf"/></linearGradient>
+</defs>
+<g transform="translate(9 5) skewX(-7)">
+ <path fill="url(#arc)" d="M4 23V4Q4 1 7 1H46A44 44 0 0 1 46 89H37V69H46A24 24 0 0 0 46 21H34L4 40Z"/>
+ <path fill="url(#one)" d="M4 49 29 33V89H7Q4 89 4 86Z"/>
+</g><g fill="none" stroke="#f6faff" stroke-width="8.5" transform="translate(119 24)">
+<path d="M4 2H18C48 2 48 46 18 46H4ZM76 13V50M76 31A14.5 15.5 0 1 1 47 31 14.5 15.5 0 1 1 76 31ZM86 13 100 48M115 13 100 50Q96 63 84 60M165 24A20.5 22.5 0 1 1 124 24 20.5 22.5 0 1 1 165 24ZM179 13V50M179 29C179 8 206 9 206 28V50M247 39C241 52 218 49 218 31C218 11 247 8 247 31H218"/>
+<path stroke="#64eed7" d="M269 50 287 2H291L309 50M274 35H304M321 -2V50"/>
+</g></svg>

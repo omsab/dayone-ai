@@ -1,27 +1,87 @@
-(()=>{
-const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),tau=2*Math.PI,{sin,cos}=Math;
-cv.width=1500;cv.height=1376;ctx.translate(750,688);
-let seed=22;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
-const pts=[];
-for(let i=0;i<560;i++){
- let t=tau*i/560,r=345+95*cos(3*t),a=2*t+.45,x=r*cos(a),y=r*sin(a),z=182*sin(3*t);
- let dx=-285*sin(3*t)*cos(a)-2*y,dy=-285*sin(3*t)*sin(a)+2*x,dz=546*cos(3*t),h=Math.hypot(dx,dy),m=Math.hypot(h,dz);
- for(let j=0;j<104;j++){
- let b=tau*j/104+t*2,radius=131+19*sin(5*t+b*3)+8*cos(7*b+3*t)+(rand()<.09?rand()*80:0);
- let u=cos(b)*radius,v=sin(b)*radius;
- let X=x-u*dy/h-v*dx*dz/(m*h),Y=y+u*dx/h-v*dy*dz/(h*m),Z=z+v*h/m;
- pts.push([X,Y*.93-Z*.36,Z*.93+Y*.36, (.55+.45*cos(b*4+5*t)),t])
- }}
-pts.sort((a,b)=>a[2]-b[2]);
-for(let i=0;i<1400;i++){let x=rand()*1420-710,y=rand()*1300-650;ctx.fillStyle='rgba(134,209,255,'+rand()*.65+')';let d=rand()**4*3+.6;ctx.fillRect(x,y,d,d)}
-for(let k=0;k<2;k++){ctx.beginPath();ctx.ellipse(0,0,685,365,-.53+k*1.65,0,tau);ctx.strokeStyle='#7ed6ff32';ctx.lineWidth=1.5;ctx.stroke()}
-for(let [x,y,z,q,t] of pts){
- let hue=207+42*x/530+12*sin(t),light=58+q*17+z/25;
- ctx.fillStyle='hsla('+Math.round(hue)+',100%,'+Math.round(light)+'%,'+(.43+q*.4+z*.0005)+')';
- let w=2.3+q*2.7+z/185;ctx.fillRect(x,y,w,w)
-}
-for(let [x,y,col] of [[-538,390,'#5cfade'],[485,-429,'#979afe'],[322,457,'#91e8ff']]){
-let g=ctx.createRadialGradient(x,y,0,x,y,43);g.addColorStop(0,col);g.addColorStop(1,col+'00');ctx.fillStyle=g;ctx.fillRect(x-44,y-44,88,88);ctx.fillStyle='white';ctx.beginPath();ctx.arc(x,y,6,0,tau);ctx.fill()}
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-cv.style.transition='transform .5s ease-out';cv.onpointermove=e=>{if(e.pointerType==='mouse')cv.style.transform='perspective(900px) rotateY('+(e.offsetX/cv.clientWidth-.5)*16+'deg) rotateX('+(e.offsetY/cv.clientHeight-.5)*-16+'deg)'};cv.onpointerleave=()=>cv.style.transform='none'}
+(() => {
+  const canvas = document.querySelector('.art canvas');
+  const ctx = canvas.getContext('2d');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const tau = 2 * Math.PI;
+  const arc = new Path2D('M4 23V4Q4 1 7 1H46A44 44 0 0 1 46 89H37V69H46A24 24 0 0 0 46 21H34L4 40Z');
+  const one = new Path2D('M4 49 29 33V89H7Q4 89 4 86Z');
+  const layers = document.createElement('canvas');
+  const g = layers.getContext('2d');
+  const size = 1440;
+  layers.width = layers.height = canvas.width = canvas.height = size;
+  g.scale(2,2);
+  g.translate(360,360);
+
+  // The illuminated ribs follow the same two curves as the small mark.
+  function gradient(stops) {
+    const grad = g.createLinearGradient(10,0,66,95);
+    stops.forEach(([pos,color]) => grad.addColorStop(pos,color));
+    return grad;
+  }
+  for(let i=32;i>=0;i--){
+    const t=i/32;
+    g.save();
+    g.translate(-152-80*t,-194+83*t);
+    g.transform(3.88,-.57,-.41,3.98,0,0);
+    g.lineWidth=i===0?.55:.29;
+    g.strokeStyle=gradient([[0,'#52ffee'],[.46,'#1197c9'],[.68,'#44e9fe'],[1,'#615aff']]);
+    g.globalAlpha=1-.8*t;
+    for(const shape of [arc,one]){
+      g.fillStyle='#061525';
+      if(i===0){
+        g.fillStyle=shape===one ?
+          gradient([[0,'#12485c'],[.38,'#ecffff'],[.6,'#53ffdf'],[1,'#0079a7']]) :
+          gradient([[0,'#d7fffc'],[.14,'#5dffdd'],[.34,'#0e939f'],[.54,'#103a68'],[.79,'#37c7f7'],[1,'#756bff']]);
+        g.strokeStyle='#c2fbff';
+      }
+      g.fill(shape);
+      g.stroke(shape);
+    }
+    if(!i){
+      g.clip(arc);
+      for(let j=0;j<68;j++){
+        g.beginPath();
+        g.arc(46,45,24+j*.3,-Math.PI/2,Math.PI/2);
+        g.strokeStyle='rgba(190,255,255,.24)';
+        g.lineWidth=.09;
+        g.stroke();
+      }
+    }
+    g.restore();
+  }
+
+  let raf,visible=false;
+  function paint(time){
+    ctx.setTransform(2,0,0,2,720,720);
+    ctx.clearRect(-360,-360,720,720);
+    const clock=motion.matches?0:time/1000;
+    for(let j=0;j<4;j++){
+      ctx.save();
+      ctx.rotate(-.64+j*.12);
+      ctx.scale(1,.64+j*.07);
+      const r=298+j*14;
+      ctx.beginPath();
+      ctx.arc(0,0,r,0,tau);
+      ctx.lineWidth=.8;
+      ctx.strokeStyle='#7ed6ff38';
+      ctx.setLineDash(j%2?[1,6]:[]);
+      ctx.stroke();
+      const a=clock*(.12+j*.026)+j*2.33;
+      ctx.fillStyle=j%2?'#91aeff':'#8cfff3';
+      ctx.shadowColor=ctx.fillStyle;
+      ctx.shadowBlur=15;
+      ctx.beginPath();
+      ctx.arc(r*Math.cos(a),r*Math.sin(a),3.3,0,tau);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.drawImage(layers,-360,-360+Math.sin(clock*.85)*7,720,720);
+    if(visible&&!motion.matches)raf=requestAnimationFrame(paint);
+  }
+  function update(){
+    cancelAnimationFrame(raf);
+    if(visible)paint(performance.now());
+  }
+  motion.addEventListener('change',update);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;update()}).observe(canvas);
 })();

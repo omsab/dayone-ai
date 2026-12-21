@@ -23,3 +23,9 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(48px,5.15vw,80px);letter-spacing:-.06em;l
 @media(max-width:1100px) and (min-width:881px){.project{grid-template-columns:47% 50%}}
 @media(max-width:880px){.phones{width:min(100%,520px);margin:32px auto 0;padding-bottom:38px}.project{padding-inline:5%}}
 @media(prefers-reduced-motion:reduce){.phones:hover img:nth-child(2){transform:none}}
+/* DayOne identity */
+html{--bg:#040c16}
+.intro .art{aspect-ratio:1;width:106%;margin-inline-start:-3%;background:radial-gradient(closest-side at 45% 45%,#00cbb433,transparent),radial-gradient(closest-side at 60% 63%,#204cbe4f,transparent)}
+.intro:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#93bccd30 .8px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(ellipse at 75% 50%,black,transparent 50%)}
+[dir=rtl] .intro:before{transform:scaleX(-1)}
+@media(max-width:880px){.intro .art{width:min(100%,480px);margin:8px auto 16px}.intro:before{mask-image:radial-gradient(ellipse at 50% 78%,black,transparent 55%)}}
