@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../assets/darbify_icon_1024.png" />
+  <link rel="canonical" href="https://dayone-ai.de/darbify/privacy.html" />
+  <title>Darbify — Privacy Policy / Datenschutzerklärung</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --border: #1f2937;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .lang-bar a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+      font-size: 14px;
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 28px;
+    }
+    h1 { margin-top: 0; font-size: 28px; }
+    h2 { margin-top: 24px; font-size: 18px; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="lang-bar">
+      <a href="index.html">← Darbify</a>
+      <a href="#en">English</a>
+      <a href="#de">Deutsch</a>
+      <a href="delete-account.html">Account Deletion / Konto löschen</a>
+    </div>
+
+    <section id="en" class="card" lang="en">
+      <h1>Darbify Privacy Policy</h1>
+      <div class="meta">App Package: <code>ai.dayone.darbify</code> · Last updated: December 21, 2026</div>
+      <p>
+        Darbify ("we", "our", or "the app") is a smart travel and city exploration companion.
+        This Privacy Policy explains what data Darbify collects, how it is used, and how you can delete your account and data.
+      </p>
+
+      <h2>1. Account &amp; Cloud Sync Data</h2>
+      <p>
+        You can browse Darbify as a guest or create an account using Email, Google Sign-In, or Apple Sign-In.
+        When you sign in, we securely store the following data on Supabase (encrypted in transit via HTTPS/TLS):
+      </p>
+      <ul>
+        <li><strong>Account info:</strong> Email address, optional display name, profile avatar URL (if provided by your sign-in provider), and internal user ID.</li>
+        <li><strong>Travel data &amp; preferences:</strong> Saved itineraries, trip planning preferences, selected accommodation details and location when provided, saved hotels, restaurants, and events, plus app language and theme preferences.</li>
+      </ul>
+
+      <h2>2. Optional Location Access (GPS)</h2>
+      <p>
+        Location access is strictly optional and used only in the foreground when you explicitly tap
+        <em>"Use my current location"</em> to discover nearby restaurants or your current city. The coordinates are sent through our backend to location and restaurant-search providers, such as Geoapify, to return nearby results. A location you select for accommodation may be stored with your saved itinerary.
+        Darbify <strong>never</strong> tracks your location in the background and does not use it for advertising.
+      </p>
+
+      <h2>3. AI &amp; Third-Party Travel Services</h2>
+      <p>
+        To generate personalized travel itineraries and show live travel information, trip preferences (such as destination, dates, interests, pace, and optional travel notes) and search queries are processed via our Supabase backend and trusted data providers, including:
+      </p>
+      <ul>
+        <li><strong>Supabase:</strong> Authentication, database storage, and serverless Edge Functions.</li>
+        <li><strong>OpenStreetMap &amp; Photon:</strong> Interactive map tiles, place search, and nearby restaurant discovery.</li>
+        <li><strong>Wikipedia &amp; Wikimedia Commons:</strong> City summaries and attraction descriptions/images.</li>
+        <li><strong>Open-Meteo:</strong> Weather forecasts and city geocoding.</li>
+        <li><strong>Google Gemini and Groq:</strong> AI processing for itinerary generation; Gemini may also process selected event and nearby-restaurant searches.</li>
+        <li><strong>Geoapify and Ticketmaster:</strong> Nearby place/restaurant searches and live event listings.</li>
+        <li><strong>Google Sign-In / Apple Sign-In:</strong> Optional federated authentication.</li>
+      </ul>
+
+      <h2>4. Diagnostic &amp; Crash Reports</h2>
+      <p>
+        To diagnose errors and improve reliability, the app automatically sends rate-limited technical reports to Supabase when an eligible error occurs and a connection is available. Reports can include a fingerprint, error type, sanitized message and stack trace, app version, device platform, language, and whether the error was fatal. Reports submitted while signed in are associated with an internal account identifier; the identifier is detached when that account is deleted. This reporting has no in-app opt-out. The sanitizer removes common credentials, email addresses, and device paths, but error text may still contain technical context.
+      </p>
+
+      <h2>5. Device Capability &amp; Local Storage</h2>
+      <p>
+        Darbify checks basic local device capability (such as approximate memory tier and OS version) and network connectivity solely on-device to optimize itinerary generation and offline caching. This hardware score never leaves your device.
+      </p>
+
+      <h2>6. No Ads &amp; No Data Selling</h2>
+      <p>
+        Darbify contains no third-party advertising SDKs and does not sell or rent your personal data to any third party.
+      </p>
+
+      <h2>7. Data Retention &amp; Account Deletion</h2>
+      <p>
+        You retain full control over your data. You can permanently delete your account and all associated cloud and local data at any time directly inside the app via
+        <strong>Profile → Delete Account</strong>. For full instructions or web-assisted deletion requests, visit our
+        <a href="delete-account.html">Account Deletion page</a>.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        If you have privacy questions or data requests, contact us at:
+        <a href="mailto:support@dayone-ai.de">support@dayone-ai.de</a>
+      </p>
+    </section>
+
+    <section id="de" class="card" lang="de">
+      <h1>Darbify Datenschutzerklärung</h1>
+      <div class="meta">App-Paket: <code>ai.dayone.darbify</code> · Zuletzt aktualisiert: 21. Dezember 2026</div>
+      <p>
+        Darbify („wir“, „unser“ oder „die App“) ist ein intelligenter Begleiter für Reiseplanung und Stadterkundung.
+        Diese Datenschutzerklärung erläutert, welche Daten Darbify erhebt, wie sie verwendet werden und wie Sie Ihr Konto und Ihre Daten vollständig löschen können.
+      </p>
+
+      <h2>1. Konto- und Cloud-Synchronisationsdaten</h2>
+      <p>
+        Sie können Darbify als Gast nutzen oder ein Konto per E-Mail, Google Sign-In oder Apple Sign-In erstellen.
+        Wenn Sie angemeldet sind, speichern wir die folgenden Daten sicher bei Supabase (verschlüsselt bei der Übertragung via HTTPS/TLS):
+      </p>
+      <ul>
+        <li><strong>Kontodaten:</strong> E-Mail-Adresse, optionaler Anzeigename, Profilbild-URL (sofern vom Anmeldeanbieter bereitgestellt) und interne Benutzer-ID.</li>
+        <li><strong>Reisedaten und Einstellungen:</strong> Gespeicherte Reisepläne, Präferenzen zur Reiseplanung, ausgewählte Unterkunftsdetails und -standorte (falls angegeben), gespeicherte Hotels, Restaurants und Events sowie Sprach- und Designeinstellungen der App.</li>
+      </ul>
+
+      <h2>2. Optionaler Standortzugriff (GPS)</h2>
+      <p>
+        Der Standortzugriff ist strikt optional und wird ausschließlich im Vordergrund verwendet, wenn Sie ausdrücklich auf
+        <em>„Aktuellen Standort verwenden“</em> tippen, um Restaurants in der Nähe oder Ihre aktuelle Stadt zu finden. Die Koordinaten werden über unser Backend an Standort- und Restaurantsuchanbieter wie Geoapify gesendet, um Ergebnisse in Ihrer Nähe abzurufen. Ein von Ihnen ausgewählter Unterkunftsstandort kann zusammen mit Ihrem gespeicherten Reiseplan hinterlegt werden.
+        Darbify verfolgt Ihren Standort <strong>niemals</strong> im Hintergrund und nutzt ihn nicht für Werbung.
+      </p>
+
+      <h2>3. KI- und Reise-Drittanbieter</h2>
+      <p>
+        Zur Erstellung personalisierter Reisepläne und zur Anzeige aktueller Reiseinformationen werden Ihre Reisepräferenzen (wie Reiseziel, Reisedaten, Interessen, Reisetempo und optionale Reisenotizen) sowie Suchanfragen über unser Supabase-Backend und vertrauenswürdige Datenanbieter verarbeitet, darunter:
+      </p>
+      <ul>
+        <li><strong>Supabase:</strong> Authentifizierung, Datenbankspeicherung und serverlose Edge Functions.</li>
+        <li><strong>OpenStreetMap &amp; Photon:</strong> Interaktive Kartenkacheln, Ortssuche und Entdeckung von Restaurants in der Nähe.</li>
+        <li><strong>Wikipedia &amp; Wikimedia Commons:</strong> Stadtübersichten sowie Beschreibungen und Bilder von Sehenswürdigkeiten.</li>
+        <li><strong>Open-Meteo:</strong> Wettervorhersagen und Geokodierung von Städten.</li>
+        <li><strong>Google Gemini und Groq:</strong> KI-Verarbeitung für die Erstellung von Reiseplänen; Gemini kann zudem ausgewählte Event- und Restaurantsuchen in der Nähe verarbeiten.</li>
+        <li><strong>Geoapify und Ticketmaster:</strong> Suche nach Orten/Restaurants in der Nähe und aktuelle Veranstaltungsangebote.</li>
+        <li><strong>Google Sign-In / Apple Sign-In:</strong> Optionale Anmeldung über Drittanbieter.</li>
+      </ul>
+
+      <h2>4. Diagnose- und Absturzberichte</h2>
+      <p>
+        Zur Fehleranalyse und Verbesserung der Stabilität sendet die App automatisch mengenbegrenzte technische Berichte an Supabase, sobald ein entsprechender Fehler auftritt und eine Internetverbindung besteht. Die Berichte können einen Fingerabdruck (Fingerprint), den Fehlertyp, eine bereinigte Fehlermeldung samt Stack-Trace, die App-Version, die Geräteplattform, die Sprache sowie die Information enthalten, ob der Fehler zum Absturz führte. Berichte, die im angemeldeten Zustand gesendet werden, sind mit einer internen Konto-ID verknüpft; diese Verknüpfung wird beim Löschen des Kontos entfernt. Für diese Berichterstattung gibt es in der App keine Deaktivierungsoption. Die Bereinigung entfernt gängige Zugangsdaten, E-Mail-Adressen und Gerätepfade; der Fehlertext kann jedoch weiterhin technischen Kontext enthalten.
+      </p>
+
+      <h2>5. Geräteleistung und lokale Speicherung</h2>
+      <p>
+        Darbify prüft grundlegende lokale Gerätefähigkeiten (wie den ungefähren Arbeitsspeicherbereich und die Betriebssystemversion) sowie den Netzwerkstatus ausschließlich lokal auf dem Gerät, um die Reiseplanerstellung und das Offline-Caching zu optimieren. Dieser Hardware-Wert verlässt Ihr Gerät niemals.
+      </p>
+
+      <h2>6. Keine Werbung und kein Datenverkauf</h2>
+      <p>
+        Darbify enthält keine Werbe-SDKs von Drittanbietern und verkauft oder vermietet Ihre personenbezogenen Daten nicht an Dritte.
+      </p>
+
+      <h2>7. Datenspeicherung und Kontolöschung</h2>
+      <p>
+        Sie behalten jederzeit die volle Kontrolle über Ihre Daten. Sie können Ihr Konto sowie alle zugehörigen Cloud- und lokalen Daten jederzeit direkt in der App unter
+        <strong>Profil → Konto löschen</strong> dauerhaft löschen. Vollständige Anweisungen sowie die Möglichkeit zur Löschung per E-Mail finden Sie auf unserer
+        <a href="delete-account.html">Seite zur Kontolöschung</a>.
+      </p>
+
+      <h2>8. Kontakt</h2>
+      <p>
+        Bei Fragen zum Datenschutz oder zu Datenanfragen erreichen Sie uns unter:
+        <a href="mailto:support@dayone-ai.de">support@dayone-ai.de</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
