@@ -24,14 +24,14 @@
     g.translate(-152-80*t,-194+83*t);
     g.transform(3.88,-.57,-.41,3.98,0,0);
     g.lineWidth=i===0?.55:.29;
-    g.strokeStyle=gradient([[0,'#52ffee'],[.46,'#1197c9'],[.68,'#44e9fe'],[1,'#615aff']]);
+    g.strokeStyle=gradient([[0,'#52ffee'],[.46,'#1197c9'],[.68,'#58dcec'],[1,'#ff9f7b']]);
     g.globalAlpha=1-.8*t;
     for(const shape of [arc,one]){
       g.fillStyle='#061525';
       if(i===0){
         g.fillStyle=shape===one ?
           gradient([[0,'#12485c'],[.38,'#ecffff'],[.6,'#53ffdf'],[1,'#0079a7']]) :
-          gradient([[0,'#d7fffc'],[.14,'#5dffdd'],[.34,'#0e939f'],[.54,'#103a68'],[.79,'#37c7f7'],[1,'#756bff']]);
+          gradient([[0,'#d7fffc'],[.14,'#5dffdd'],[.34,'#0e939f'],[.54,'#103a68'],[.79,'#4fc3ea'],[1,'#ffb48c']]);
         g.strokeStyle='#c2fbff';
       }
       g.fill(shape);
@@ -67,7 +67,7 @@
       ctx.setLineDash(j%2?[1,6]:[]);
       ctx.stroke();
       const a=clock*(.12+j*.026)+j*2.33;
-      ctx.fillStyle=j%2?'#91aeff':'#8cfff3';
+      ctx.fillStyle=j%2?'#ffc792':'#8cfff3';
       ctx.shadowColor=ctx.fillStyle;
       ctx.shadowBlur=15;
       ctx.beginPath();

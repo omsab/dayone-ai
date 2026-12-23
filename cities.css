@@ -4,7 +4,7 @@
 .cities button:hover:before{transform:scale(1.09)}
 .cities button[aria-pressed=true]{border-color:#6cebd6;box-shadow:0 0 0 2px #6cebd6;color:#9ffdeb}
 .cities button[aria-pressed=true]:after{content:"✓";position:absolute;top:5px;right:5px;font:700 12px/18px Arial;border-radius:100%;background:#79f9d9;color:#0b3141;width:18px;text-shadow:none}
-.project .cities{margin:22px 0 30px}.project .cities button[aria-pressed=true]{box-shadow:0 0 0 2px #0e726c}.project .cities button{min-height:73px}
+.project .cities{margin:22px 0 30px}.project .cities button{min-height:73px}
 @media(min-width:861px){.hero .copy{padding:42px 0}.hero .land{width:min(66%,900px)}.hero .land .device{width:34%;max-width:39cqh}}
 @media(max-width:1100px){.cities{gap:7px}.cities button{font-size:13px;min-height:70px}}
 @media(max-width:880px){.project .cities{margin-inline:auto}}
@@ -24,7 +24,7 @@ html[dir=rtl] .track i{transform-origin:right}
 .tourtools button:hover{background:var(--line);color:var(--accent)}
 html[dir=rtl] .tourtools button:not(.playCity){transform:scaleX(-1)}
 .project .cities{margin-bottom:0}
-.project .tourbar{--accent:#0f6666;--line:#14445330;margin-bottom:20px}
+.project .tourbar{--accent:var(--sun);--line:#ffffff4d;margin-bottom:20px}
 .phones,.display .device{position:relative}
 .outgoing{pointer-events:none!important;transition:none!important}
 img.outgoing{z-index:2}

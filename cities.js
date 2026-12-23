@@ -2,7 +2,7 @@ const assetRoot=new URL('assets/',document.currentScript.src).href;const destina
 const cityText={ar:['إسطنبول','باريس','برلين','تورونتو','اختر مدينة لاستكشاف التطبيق'],en:['Istanbul','Paris','Berlin','Toronto','Choose a city to explore the app'],de:['Istanbul','Paris','Berlin','Toronto','Stadt für die Vorschau wählen']};
 const requested=new URLSearchParams(location.search).get('city');
 let city=destinations.includes(requested)?requested:destinations[0];
-function shot(l,n){return (city==='toronto'?'':city+'/')+l+n+'.png'}
+function shot(l,n){return (city==='toronto'?'':city+'/')+l+n+'.webp'}
 function query(){return '?lang='+lang.value+'&city='+city}
 const tour=(()=>{
 const box=document.querySelector('.cities'),stage=document.querySelector('.land,.phones'),vista=document.querySelector('.vista');
