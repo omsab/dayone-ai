@@ -1,13 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 100" role="img" aria-label="DayOne AI"><defs>
- <linearGradient id="arc" x2=".8" y2="1">
- <stop stop-color="#b2fff1"/><stop offset=".35" stop-color="#51efdb"/><stop offset=".77" stop-color="#38bafa"/><stop offset="1" stop-color="#797bff"/>
- </linearGradient>
- <linearGradient id="one" x2=".25" y2="1"><stop stop-color="#efffff"/><stop offset="1" stop-color="#47efcf"/></linearGradient>
-</defs>
-<g transform="translate(9 5) skewX(-7)">
- <path fill="url(#arc)" d="M4 23V4Q4 1 7 1H46A44 44 0 0 1 46 89H37V69H46A24 24 0 0 0 46 21H34L4 40Z"/>
- <path fill="url(#one)" d="M4 49 29 33V89H7Q4 89 4 86Z"/>
-</g><g fill="none" stroke="#f6faff" stroke-width="8.5" transform="translate(119 24)">
-<path d="M4 2H18C48 2 48 46 18 46H4ZM76 13V50M76 31A14.5 15.5 0 1 1 47 31 14.5 15.5 0 1 1 76 31ZM86 13 100 48M115 13 100 50Q96 63 84 60M165 24A20.5 22.5 0 1 1 124 24 20.5 22.5 0 1 1 165 24ZM179 13V50M179 29C179 8 206 9 206 28V50M247 39C241 52 218 49 218 31C218 11 247 8 247 31H218"/>
-<path stroke="#64eed7" d="M269 50 287 2H291L309 50M274 35H304M321 -2V50"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 100" role="img" aria-label="DayOne AI">
+  <title>DayOne AI</title>
+  <defs>
+    <linearGradient id="arc" x1="0" y1="0" x2=".78" y2="1">
+      <stop stop-color="#c1fff1"/><stop offset=".3" stop-color="#62f3db"/>
+      <stop offset=".72" stop-color="#3ec7fa"/><stop offset="1" stop-color="#8084ff"/>
+    </linearGradient>
+    <linearGradient id="one" x2=".25" y2="1"><stop stop-color="#eefffc"/><stop offset="1" stop-color="#4bf3d1"/></linearGradient>
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#92ffe0"/><stop offset="1" stop-color="#54dce3"/></linearGradient>
+  </defs>
+  <!-- The D and the ascending 1 share the cap line and baseline of the word. -->
+  <g transform="translate(7.5 9) scale(.765) skewX(-7)">
+    <path fill="url(#arc)" d="M4 23V4Q4 1 7 1H46A44 44 0 0 1 46 89H37V69H46A24 24 0 0 0 46 21H34L4 40Z"/>
+    <path fill="url(#one)" d="M4 49 29 33V89H7Q4 89 4 86Z"/>
+  </g>
+  <g fill="#f3fafd" fill-rule="evenodd">
+    <path d="M113 30H124V77H113V71Q108 78 98 78C85 78 76 68 76 53.5S85 29 98 29Q108 29 113 36ZM87 53.5C87 73 113.5 73 113.5 53.5S87 34 87 53.5Z"/>
+    <path d="M129 30H141L154 64L166 30H178L158 81Q152 98 135 95V85Q145 87 148 77Z"/>
+    <path d="M214 11C258 11 258 78 214 78S170 11 214 11ZM214 22C186 22 186 67 214 67S242 22 214 22Z"/>
+    <path d="M255 30H266V36C275 24 298 26 298 48V77H287V50C287 35 266 36 266 52V77H255Z"/>
+    <path d="M351 57H316C318 70 334 72 341 63L350 67C346 75 338 78 329 78C314 78 305 68 305 54C305 40 315 29 329 29C345 29 353 41 351 57ZM316 49H341C339 35 319 35 316 49Z"/>
+  </g>
+  <path fill="url(#ai)" d="M368 77L392 12H406L430 77H418L413 63H385L380 77ZM388.5 53H409.5L399 23ZM438 12H450V77H438Z" fill-rule="evenodd"/>
+</svg>

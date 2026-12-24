@@ -67,3 +67,5 @@ article:nth-child(3) svg{background:#ffd59624;color:var(--sun)}
 .project,[dir=rtl] .project{background:linear-gradient(#0f3543,#1d6472 58%,#d98f78 88%,#ffc58f)}
 .focus{padding:68px 0}.cols p{margin-inline:auto}article{margin-top:14px}
 }
+
+.founder .founder-links{flex-wrap:wrap;gap:16px 23px}.founder-links a{font-size:15px;gap:9px}.founder-links .cta{padding:13px 20px}

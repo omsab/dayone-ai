@@ -1,6 +1,6 @@
 # DayOne AI
 
-[DayOne AI](https://dayone-ai.de/) is a software development and consulting project founded by Omar Alsabbagh. This repository contains the public website, the two product tours and the Darbify policy pages. The Android applications are developed separately.
+[DayOne AI](https://dayone-ai.de/) is a software development and consulting project founded by Omar Alsabbagh. This repository contains the public website, the founder’s career timeline, the two product tours and the Darbify policy pages. The Android applications are developed separately.
 
 ## Published pages
 
@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | DayOne AI | [Home](https://dayone-ai.de/?lang=en) | [Startseite](https://dayone-ai.de/?lang=de) | [الرئيسية](https://dayone-ai.de/?lang=ar) |
 | Omar Alsabbagh | [Founder](https://dayone-ai.de/?lang=en#founder) | [Gründer](https://dayone-ai.de/?lang=de#founder) | [المؤسّس](https://dayone-ai.de/?lang=ar#founder) |
+| Omar Alsabbagh · Timeline | [My journey](https://dayone-ai.de/journey/?lang=en) | [Mein Werdegang](https://dayone-ai.de/journey/?lang=de) | [مسيرتي المهنية](https://dayone-ai.de/journey/?lang=ar) |
 | Darbify | [Trip planner](https://dayone-ai.de/darbify/?lang=en) | [Reiseplanung](https://dayone-ai.de/darbify/?lang=de) | [تخطيط الرحلات](https://dayone-ai.de/darbify/?lang=ar) |
 | TableQ | [Queue management](https://dayone-ai.de/tableq/?lang=en) | [Warteliste](https://dayone-ai.de/tableq/?lang=de) | [إدارة الانتظار](https://dayone-ai.de/tableq/?lang=ar) |
 
@@ -23,10 +24,11 @@ The website uses static HTML, CSS and JavaScript. Serve the repository root loca
 | Area | Source | Editorial notes |
 | --- | --- | --- |
 | Homepage | `index.html`, `home.js`, `home.css`, `art.js` | Keep the English HTML fallback, descriptions and translated text in sync. |
-| Founder | `#founder` in `index.html`, `copy` in `home.js` | The three first-person paragraphs cover work in Berlin, the purpose of DayOne AI and building Darbify. Keep the approved Arabic experience-based headline and the Senior Java Developer title in English and German. |
+| Founder | `#founder` in `index.html`, `copy` in `home.js` | The three first-person paragraphs cover work in Berlin, the purpose of DayOne AI and building Darbify. Use عمر الصبّاغ in Arabic and Senior Java Developer in English and German. Keep the profile and timeline consistent across languages with ten years of professional experience, including eight in software development. |
+| Career timeline | `journey/index.html`, `copy.js`, `journey.js`, `scenes.js`, `journey.css` in `journey/` | The founder link preserves the selected language. Keep the seven chapters aligned with the illustrations and dates. Leave private CVs and contact details out of the public tree. |
 | Products | `darbify/`, `tableq/`, `app.js`, `style.css`, `tableq.css` | Each folder has its own `index.html` and `content.js`. Six illustrated steps per product share one gallery renderer. |
 | Tours | `tour.js`, `cities.js`, `places.js`, `cities.css` | Darbify uses `city` for Istanbul, Paris, Berlin or Toronto. TableQ uses `place` for restaurant, cafe, salon or clinic. Each tour has 72 WebP screenshots across three languages. |
-| Shared identity | `theme.css`, `identity.css`, `assets/` | Preserve the DayOne AI monogram, Darbify coral and TableQ sage and honey accents. |
+| Shared identity | `theme.css`, `identity.css`, `assets/` | Use `assets/dayone.svg` for the wordmark with the D incorporated into the name and `assets/dayone-symbol.svg` for the standalone icon. Preserve Darbify coral and TableQ sage and honey accents. |
 | Language | `language.js`, `language.css` | An explicit valid `lang` overrides the saved choice for the visit. The picker saves `dayone-ai.language` locally. English is the fallback. Arabic uses RTL. |
 
 ## Publication checks
