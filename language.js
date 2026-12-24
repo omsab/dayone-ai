@@ -29,7 +29,10 @@
    };
    list.append(button);return button;
  });
+ const skip=document.querySelector('.skip');
+ const skipText=skip?.textContent;
  function update(){
+   if(skip)skip.textContent=select.value==='ar'?'انتقل إلى المحتوى':select.value==='de'?'Zum Inhalt springen':skipText;
    trigger.querySelector('bdi').textContent=select.selectedOptions[0].text;
    trigger.setAttribute('aria-label',({ar:'تغيير اللغة، ',de:'Sprache ändern, ',en:'Change language, '})[select.value]+select.selectedOptions[0].text);
    choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===select.selectedIndex)));
