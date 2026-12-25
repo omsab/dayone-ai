@@ -35,7 +35,7 @@ h1 span+span{color:var(--mint);background:linear-gradient(109deg,#c7fff2 0%,#6bf
 .primary,.social,.apps a,.rail a{transition:transform .28s,color .28s,background .28s}
 .primary:hover,.social:hover,.apps a:hover{transform:translateY(-4px)}
 .portrait{position:absolute;inset-inline-end:-1%;width:min(50%,max(500px,68vh));aspect-ratio:1;top:47%;transform:translateY(-50%);z-index:-1}
-.portrait img{position:absolute;width:97%;height:97%;inset:1.5%;mask-image:radial-gradient(ellipse 51% 59% at 50% 45%,black 42%,#000c 56%,transparent 87%);filter:saturate(.77) contrast(1.05)}
+.portrait img{position:absolute;width:97%;height:97%;inset:1.5%;mask-image:radial-gradient(ellipse 51% 59% at 50% 45%,black 42%,#000c 56%,transparent 87%);filter:contrast(1.03)}
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#061721 0%,#061721bb 12%,transparent 34%);mask-image:radial-gradient(ellipse,black 50%,transparent 73%)}
 .orbit{position:absolute;inset:-6%;width:112%;height:112%;stroke:#86d3e745;stroke-width:.8}
 .track{transform-origin:50% 50%;animation:turn 58s linear infinite}
